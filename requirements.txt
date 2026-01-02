@@ -1,0 +1,17 @@
+opencv-python
+ultralytics
+streamlit
+numpy
+pandas
+matplotlib
+Pillow
+seaborn
+scikit-learn
+plotly
+tensorflow
+torch
+torchvision
+tqdm
+mlxtend
+ultralytics
+
