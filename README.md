@@ -16,9 +16,7 @@ SRSR is an AI-powered system designed to monitor retail stores in real-time, pro
 
 ## Installation
 ```bash
-git clone https://github.com/your-username/Smart-Retail-Surveillance-Reporter.git
-cd Smart-Retail-Surveillance-Reporter
-pip install -r requirements.txt
+git clone https://github.com/khushhiii08/Smart-Retail-Surveillance-Reporter.git
 ```
 #Usage
 ```bash
