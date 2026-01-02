@@ -11,7 +11,8 @@ SRSR is an AI-powered system designed to monitor retail stores in real-time, pro
 
 ## Technologies Used
 - Python, OpenCV
-- YOLOv8 (Object Detection)
+- YOLO11 (Object Detection)
+- BoT-SORT (tracking)
 - Streamlit (Web Interface and UI)
 
 ## Installation
